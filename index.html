@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento de Insulfilm</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Agendamento de Serviço</h2>
+        <form action="/agendar" method="POST">
+            <div class="form-group">
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required>
+            </div>
+
+            <div class="form-group">
+                <label for="telefone">Telefone / WhatsApp:</label>
+                <input type="tel" id="telefone" name="telefone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="carro">Modelo do Carro:</label>
+                <input type="text" id="carro" name="carro" required>
+            </div>
+
+            <div class="form-group">
+                <label for="tipo-pelicula">Tipo de Película (Insulfilm):</label>
+                <select id="tipo-pelicula" name="tipo-pelicula" required>
+                    <option value="">Selecione...</option>
+                    <option value="Economica">Econômica (G5/G20/G35)</option>
+                    <option value="Profissional">Profissional (Poliéster)</option>
+                    <option value="Ceramica">Nnano Cerâmica (Térmica)</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="data">Data:</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="horario">Horário:</label>
+                    <input type="time" id="horario" name="horario" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-enviar">Confirmar Agendamento</button>
+        </form>
+    </div>
+
+</body>
+</html>
